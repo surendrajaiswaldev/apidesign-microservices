@@ -1,0 +1,36 @@
+# Maven build output (all modules)
+target/
+HELP.md
+
+# Node / Vite build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local env files (commit .env.example only)
+.env
+.env.local
+.env.*.local
+*.local-secrets.yml
+
+# Logs
+*.log
+*.log.gz
+logs/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (if any local mounts created)
+pgdata/
